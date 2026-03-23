@@ -1,1 +1,2 @@
 Conflict line from auth
+Conflict line from ui
